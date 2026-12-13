@@ -60,8 +60,12 @@ The included projects along with my CV should provide a solid indication of my e
 ---
 *Kraken Robotics* - 2024/Present
 *Robotics Software Developer - Vehicle Team*
-: - Carrying out codebase transition from bespoke towards a common off the shelf product.
-: - Developing ROS2 drivers for reliable operation of sub-surface robotic vehicles deployed in harsh environments.
+: - Carried out system installation and Site Acceptance Testing with multinational customers from NATO membered countries.
+: - Introduced near-one-button CI/CD KATFish computer setup processes for production through `mkosi`, Docker, Ansible, and custom tooling.
+: - Architect of the complete hardware to software camera system for the small form factor launch and recovery system.
+: - Setup, maintained, and developed HIL test bench for on-hardware automated integration testing.
+: - Developed translation layer for inter middleware communication between ROS and Kraken Warehouse. Secured a path for parallel development, testing, and cross compatibility between both middlewares.
+: - Developed multiple ROS/Gazebo sensor interfaces, including virtual sensors, simulated devices, ROS control nodes, and launch configurations. Taking components through the entire ROS integration process, from hardware acquisition, to simulation, to deployment. 
 
 <br />
 *Calian* - 2024
@@ -112,6 +116,10 @@ The included projects along with my CV should provide a solid indication of my e
 ### Volunteering
 ---
 *Personal*:
+
+*First Tech Challenge St. John's* - 2026
+: - Evaluated student inovation project presentations on the natural world. Judge/Scored field event competition.
+: - Assisted in organization, mentorship, and directing middleschool student teams throughout the competition.
 
 *First Lego League St. John's* - 2024
 : - Evaluated student inovation project presentations on ocean cleanup.
